@@ -78,20 +78,36 @@ FEOFILOFF, Paulo. _br-utf8.txt – Lista de palavras do português brasileiro_. 
 
 ## Desenvolvimento
 
-```text
-main.py          apresentação, partidas e perguntas ao jogador
-interface.py     tudo o que o jogo escreve e lê no terminal
-partida.py       regras: comparação das letras, tentativas e placar
-palavras.py      leitura da lista e retirada dos acentos
-historico.py     gravação do histórico em JSON
-br-utf8.txt      lista de palavras
-tests/           testes automáticos
-Dockerfile       imagem Docker do jogo
-```
-
 Rode os testes com `uv run pytest` e formate o código com `uv run black .`.
 
 As dependências ficam em `pyproject.toml`: [rich](https://github.com/Textualize/rich), para as cores, e [unidecode](https://pypi.org/project/Unidecode/), para ignorar os acentos.
+
+### Estrutura
+
+Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); os comentários foram acrescentados à mão:
+
+```text
+LETRIMAX/
+├── docs/
+│   └── capa.webp
+├── tests/        # testes automáticos
+│   └── test_letrimax.py
+├── .dockerignore
+├── .editorconfig
+├── .gitignore
+├── br-utf8.txt   # lista de palavras
+├── Dockerfile    # imagem Docker
+├── en.md         # este README em inglês
+├── historico.py  # gravação do histórico em JSON
+├── interface.py  # tudo o que o jogo escreve e lê no terminal
+├── LICENSE
+├── main.py       # apresentação, partidas e perguntas ao jogador
+├── palavras.py   # leitura da lista e retirada dos acentos
+├── partida.py    # regras: comparação das letras, tentativas e placar
+├── pyproject.toml
+├── README.md
+└── uv.lock
+```
 
 ## Histórico de versões
 
