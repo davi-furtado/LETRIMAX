@@ -2,14 +2,17 @@
 
 # LETRIMAX
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+_Jogo de adivinhação de palavras inspirado no Wordle, no terminal._
 
-Jogo de adivinhação de palavras inspirado no famoso jogo **Wordle** feito em **Python**.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=for-the-badge)](LICENSE)
+
+🇧🇷 Português | [🇺🇸 English](en.md)
 
 </div>
 
-## 📝 Descrição
+## Sobre
 
 O objetivo do jogo é descobrir a **palavra secreta de 5 letras** em até **6 tentativas**. A cada tentativa, o jogo mostra quais letras estão corretas e em qual posição, utilizando cores para facilitar a visualização:
 
@@ -17,48 +20,73 @@ O objetivo do jogo é descobrir a **palavra secreta de 5 letras** em até **6 te
 - 🟨 **Amarelo**: letra correta na posição errada
 - ⬜ **Sem cor**: letra não está na palavra
 
-## 🎮 Como jogar
+![Rodada do LETRIMAX no terminal, com quatro tentativas e as letras coloridas](docs/capa.webp)
 
-1. Execute o arquivo `main.py`
-2. Escolha a velocidade de digitação
-3. Digite palavras de 5 letras válidas até acertar ou acabar as tentativas
-4. Veja seu placar ao final de cada rodada
+## Funcionalidades
 
-## ⚙️ Requisitos
-
-- Python instalado
-- Biblioteca `unidecode`
-- Certifique-se de que o arquivo `br-utf8.txt` está na mesma pasta que o `main.py` (lamento a falta de palavras, estou buscando outra forma de inserir as palavras no jogo. Caso tenha alguma sugestão, por favor me ajude, **deixe uma issue**)
+- Palavra secreta de 5 letras, em português, com até 6 tentativas.
+- Letras coloridas para mostrar acertos e posições erradas.
+- Velocidade de digitação do texto à sua escolha.
+- Placar ao final de cada rodada.
 
 ## Instalação
 
-Clone o repositório
+### Requisitos
+
+- Python 3.13 ou mais novo
+- `uv` (ou `pip`)
+
+> [!NOTE]
+> A lista de palavras (`br-utf8.txt`) precisa ficar na mesma pasta do `main.py`. Ela tem poucas palavras de cinco letras. Se você conhece uma fonte melhor, por favor, abra uma [issue](https://github.com/davi-furtado/LETRIMAX/issues).
+
+### Passo a passo
 
 ```bash
 git clone https://github.com/davi-furtado/LETRIMAX.git
 cd LETRIMAX
-```
-
-E então
-
-```bash
 uv sync
-uv run main.py
 ```
 
-Ou com pip
+Ou com o `pip`:
 
 ```bash
-pip install Unidecode
-python main.py
+pip install rich unidecode
 ```
 
----
+## Como usar
+
+Inicie o jogo com `uv run main.py` ou, se instalou com o `pip`, `python main.py`. Depois:
+
+1. Escolha a velocidade de digitação.
+2. Digite palavras de 5 letras válidas até acertar ou acabar as tentativas.
+3. Veja seu placar ao final de cada rodada.
 
 ## Referência
 
 FEOFILOFF, Paulo. _br-utf8.txt – Lista de palavras do português brasileiro_. São Paulo: Instituto de Matemática e Estatística da Universidade de São Paulo, 2025. [Disponível aqui](https://www.ime.usp.br/~pf/dicios). Acesso em: 09 ago. 2025.
 
+## Desenvolvimento
+
+Todo o jogo está em `main.py`, e as palavras vêm de `br-utf8.txt`. As dependências ficam em `pyproject.toml`: [rich](https://github.com/Textualize/rich), para as cores, e [unidecode](https://pypi.org/project/Unidecode/), para ignorar os acentos.
+
+## Histórico de versões
+
+Ainda não há versões publicadas. Todas as mudanças estão no [histórico de commits](https://github.com/davi-furtado/LETRIMAX/commits/main).
+
+## Como contribuir
+
+Encontrou um erro ou tem uma ideia? Abra uma [issue](https://github.com/davi-furtado/LETRIMAX/issues). Para enviar uma mudança:
+
+1. Faça um [fork](https://github.com/davi-furtado/LETRIMAX/fork) do repositório.
+2. Crie um branch: `git checkout -b minha-mudanca`.
+3. Faça o commit: `git commit -m "Descreva a mudança"`.
+4. Envie o branch: `git push origin minha-mudanca`.
+5. Abra um pull request.
+
+## Autores
+
+- [Davi Reis Furtado](https://github.com/davi-furtado)
+
 ## Licença
 
-Este projeto está sob a licença [MIT](/LICENSE).
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
