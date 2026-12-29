@@ -53,6 +53,17 @@ Ou com o `pip`:
 pip install rich unidecode
 ```
 
+### Com Docker
+
+Em vez dos passos acima, com o [Docker](https://docs.docker.com/get-started/get-docker/) instalado, rode na pasta do projeto:
+
+```bash
+docker build -t letrimax .
+docker run -it --name letrimax letrimax
+```
+
+O `-it` é necessário, porque o jogo é controlado pelo teclado. Para jogar de novo, use `docker start -ai letrimax`. O histórico salvo fica dentro do contêiner: copie-o com `docker cp letrimax:/app/historico_letrimax.json .`.
+
 ## Como usar
 
 Inicie o jogo com `uv run main.py` ou, se instalou com o `pip`, `python main.py`. Depois:
@@ -67,7 +78,20 @@ FEOFILOFF, Paulo. _br-utf8.txt – Lista de palavras do português brasileiro_. 
 
 ## Desenvolvimento
 
-Todo o jogo está em `main.py`, e as palavras vêm de `br-utf8.txt`. As dependências ficam em `pyproject.toml`: [rich](https://github.com/Textualize/rich), para as cores, e [unidecode](https://pypi.org/project/Unidecode/), para ignorar os acentos.
+```text
+main.py          apresentação, partidas e perguntas ao jogador
+interface.py     tudo o que o jogo escreve e lê no terminal
+partida.py       regras: comparação das letras, tentativas e placar
+palavras.py      leitura da lista e retirada dos acentos
+historico.py     gravação do histórico em JSON
+br-utf8.txt      lista de palavras
+tests/           testes automáticos
+Dockerfile       imagem Docker do jogo
+```
+
+Rode os testes com `uv run pytest` e formate o código com `uv run black .`.
+
+As dependências ficam em `pyproject.toml`: [rich](https://github.com/Textualize/rich), para as cores, e [unidecode](https://pypi.org/project/Unidecode/), para ignorar os acentos.
 
 ## Histórico de versões
 
