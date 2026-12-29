@@ -94,6 +94,7 @@ LETRIMAX/
 │   └── test_letrimax.py
 ├── .dockerignore
 ├── .editorconfig
+├── .gitattributes
 ├── .gitignore
 ├── br-utf8.txt   # lista de palavras
 ├── Dockerfile    # imagem Docker
