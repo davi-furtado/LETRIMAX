@@ -4,9 +4,10 @@
 
 _Jogo de adivinhação de palavras inspirado no Wordle, no terminal._
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=for-the-badge)](LICENSE)
+<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
+<img src="docs/icons/json.svg" width="48" height="48" alt="JSON" title="JSON" />
+
+[![Licença MIT](docs/icons/licenca-mit.svg)](LICENSE)
 
 🇧🇷 Português | [🇺🇸 English](en.md)
 
@@ -84,11 +85,12 @@ As dependências ficam em `pyproject.toml`: [rich](https://github.com/Textualize
 
 ### Estrutura
 
-Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); os comentários foram acrescentados à mão:
+Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n -i "docs/icons/*"`); os comentários foram acrescentados à mão:
 
 ```text
 LETRIMAX/
 ├── docs/
+│   ├── icons/    # imagens deste README e os links delas
 │   └── capa.webp
 ├── tests/        # testes automáticos
 │   └── test_letrimax.py
