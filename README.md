@@ -4,9 +4,8 @@
 
 _Jogo de adivinhação de palavras inspirado no Wordle, no terminal._
 
-<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
-<img src="docs/icons/json.svg" width="48" height="48" alt="JSON" title="JSON" />
-
+![Python](docs/icons/python.svg)
+![JSON](docs/icons/json.svg)
 [![Licença MIT](docs/icons/licenca-mit.svg)](LICENSE)
 
 🇧🇷 Português | [🇺🇸 English](en.md)
