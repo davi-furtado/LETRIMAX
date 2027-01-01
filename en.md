@@ -4,9 +4,10 @@
 
 _A Wordle-inspired word guessing game for the terminal._
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-[![License MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
+<img src="docs/icons/json.svg" width="48" height="48" alt="JSON" title="JSON" />
+
+[![License MIT](docs/icons/license-mit.svg)](LICENSE)
 
 [🇧🇷 Português](README.md) | 🇺🇸 English
 
@@ -86,11 +87,12 @@ The dependencies are listed in `pyproject.toml`: [rich](https://github.com/Textu
 
 ### Structure
 
-Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); the comments were added by hand:
+Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n -i "docs/icons/*"`); the comments were added by hand:
 
 ```text
 LETRIMAX/
 ├── docs/
+│   ├── icons/    # images of this README and their links
 │   └── capa.webp
 ├── tests/        # automated tests
 │   └── test_letrimax.py
