@@ -4,9 +4,8 @@
 
 _A Wordle-inspired word guessing game for the terminal._
 
-<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
-<img src="docs/icons/json.svg" width="48" height="48" alt="JSON" title="JSON" />
-
+![Python](docs/icons/python.svg)
+![JSON](docs/icons/json.svg)
 [![License MIT](docs/icons/license-mit.svg)](LICENSE)
 
 [🇧🇷 Português](README.md) | 🇺🇸 English
